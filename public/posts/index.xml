@@ -1,0 +1,24 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+      <title>Posts on My Public Diary </title>
+      <generator uri="https://gohugo.io">Hugo</generator>
+    <link>http://localhost:1313/posts/</link>
+    <language>en-us</language>
+    
+    
+    <updated>Sun, 14 Sep 2025 15:51:10 AEST</updated>
+    
+    <item>
+      <title>Fast Mimicking Diet (FMD)</title>
+      <link>http://localhost:1313/posts/fmd/</link>
+      <pubDate>Sun, 14 Sep 2025 15:51:10 AEST</pubDate>
+      
+      <guid>http://localhost:1313/posts/fmd/</guid>
+      <description>&lt;p&gt;&amp;ldquo;The health decisions that I made in my 20s don&amp;rsquo;t count &lt;em&gt;as much&lt;/em&gt; as the ones that I will make &lt;strong&gt;now&lt;/strong&gt;.&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;I felt like I have been slacking with my diet - mainly eating out too often, oily foods.&lt;/p&gt;
+&lt;p&gt;Don&amp;rsquo;t get me wrong - I am pretty healthy. I&amp;rsquo;ve been flexitarian and stopped drinking alcohol for ~2 years (after a scare from some blood work results). I try to eat whole foods, a low sat. fat diet, and have removed a lot of processed foods from my diet. For example - I used to love Shapes. They were my go to snack. These days - it would be unfathomable for me to eat them.&lt;/p&gt;</description>
+    </item>
+    
+  </channel>
+</rss>
+
